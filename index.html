@@ -20,7 +20,7 @@
 </header>
 
 <footer class="bottom">
-  <div class="folio"><span id="cur">1</span><span class="of">of <span id="tot">5</span></span></div>
+  <div class="folio"><span id="cur">1</span><span class="of">of <span id="tot">6</span></span></div>
   <nav class="progress" id="progress" aria-label="Slides"></nav>
   <div class="ansdots" id="ansdots" aria-live="polite"></div>
   <div class="nav">
@@ -36,12 +36,13 @@
   <div class="intro">
     <p class="kicker rv">University course <span>·</span> Workshop</p>
     <h1 class="h big"><span class="ln"><span>Mathematical</span></span><span class="ln"><span><em>Problems</em></span></span></h1>
-    <p class="sub rv">Eight exercises in set theory, linear algebra and calculus.</p>
+    <p class="sub rv">Nine exercises in set theory, linear algebra, calculus and statistics.</p>
     <ol class="toc rv">
       <li><i>I.</i><span>Sets</span><b></b><u>2</u></li>
       <li><i>II.</i><span>Matrices</span><b></b><u>3</u></li>
       <li><i>III.</i><span>Derivatives</span><b></b><u>4</u></li>
       <li><i>IV.</i><span>Integrals</span><b></b><u>5</u></li>
+      <li><i>V.</i><span>Statistics</span><b></b><u>6</u></li>
     </ol>
   </div>
   <figure class="plate rv" aria-hidden="true">
@@ -184,6 +185,69 @@
         <p class="step">Keep the constant 4 and raise the power of <span class="m"><i>x</i></span> by one:</p>
         <p class="step"><span class="m"><span class="int sm"><span class="sign">∫</span></span>4<i>x</i> <i>dx</i> = 4 · <span class="frac"><span><i>x</i><sup>2</sup></span><span>2</span></span> + <i>C</i></span></p>
         <p class="res"><span class="m">2<i>x</i><sup>2</sup> + <i>C</i></span></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- V · STATISTICS -->
+<section class="slide" data-title="Statistics" data-accent="#7a3a5e">
+  <div class="head">
+    <p class="kicker rv">§ V <span>·</span> Statistics</p>
+    <h2 class="h"><span class="ln"><span>Monthly</span></span> <span class="ln"><span><em>sales</em></span></span></h2>
+  </div>
+  <div class="pair">
+    <article class="prob rv">
+      <h3><b>Problem 9.</b> <em>Mean, median, mode</em></h3>
+      <p class="task">A small business recorded its sales for the first six months of the year. Find (a) the mean, (b) the median and (c) the mode, if one exists.</p>
+      <div class="math">
+        <table class="data">
+          <tr><th>Month</th><td>Jan</td><td>Feb</td><td>Mar</td><td>Apr</td><td>May</td><td>Jun</td></tr>
+          <tr><th>Sales, $ thousands</th><td>12</td><td>15</td><td>18</td><td>14</td><td>21</td><td>20</td></tr>
+        </table>
+      </div>
+      <div class="ans">
+        <span class="alabel">Solution.</span>
+        <p class="step">(a) The total is 100 over 6 months: <span class="m"><i>x̄</i> = <span class="frac"><span>100</span><span>6</span></span> ≈ 16.67</span></p>
+        <p class="step">(b) In order <span class="m">12, 14, <u>15, 18</u>, 20, 21</span>; median <span class="m">= (15 + 18) ÷ 2 = 16.5</span></p>
+        <p class="step">(c) Every value occurs exactly once, so there is no mode.</p>
+        <p class="res two"><span class="m"><i>x̄</i> ≈ $16.67k</span><span class="m">median = $16.5k</span><span class="m">no mode</span></p>
+      </div>
+    </article>
+    <article class="prob rv">
+      <h3><b>Problem 9</b> <em>continued: the trend</em></h3>
+      <p class="task">(d) Draw a line graph of the sales. (e) Find the percentage increase from January to June. (f) Name the months with the highest and lowest sales.</p>
+      <div class="math">
+        <svg class="chart" viewBox="0 0 520 236" role="img" aria-label="Line graph of monthly sales: January 12, February 15, March 18, April 14, May 21, June 20 (thousands of dollars)">
+          <g class="gridl"><path d="M50 172H512M50 144H512M50 116H512M50 88H512M50 60H512M50 32H512"/></g>
+          <g class="axes"><path d="M50 200H512M50 200V20"/><path d="M70 200v5M154 200v5M238 200v5M322 200v5M406 200v5M490 200v5"/></g>
+          <g class="tick">
+            <text x="42" y="204">10</text><text x="42" y="176">12</text><text x="42" y="148">14</text><text x="42" y="120">16</text>
+            <text x="42" y="92">18</text><text x="42" y="64">20</text><text x="42" y="36">22</text>
+          </g>
+          <g class="mon">
+            <text x="70" y="224">Jan</text><text x="154" y="224">Feb</text><text x="238" y="224">Mar</text>
+            <text x="322" y="224">Apr</text><text x="406" y="224">May</text><text x="490" y="224">Jun</text>
+          </g>
+          <text class="unit" x="56" y="14">$ thousands</text>
+          <g class="mean"><path d="M50 106.7H512"/><text x="512" y="100">x̄ ≈ 16.67</text></g>
+          <path class="line" pathLength="1" d="M70 172L154 130L238 88L322 144L406 46L490 60"/>
+          <g class="pts">
+            <circle class="hi" cx="70" cy="172" r="5"/><circle cx="154" cy="130" r="4.5"/><circle cx="238" cy="88" r="4.5"/>
+            <circle cx="322" cy="144" r="4.5"/><circle class="hi" cx="406" cy="46" r="5"/><circle cx="490" cy="60" r="4.5"/>
+          </g>
+          <g class="val">
+            <text class="l" x="80" y="190">12 · min</text><text x="154" y="118">15</text><text x="238" y="76">18</text>
+            <text x="322" y="166">14</text><text x="406" y="34">21 · max</text><text x="490" y="48">20</text>
+          </g>
+        </svg>
+      </div>
+      <div class="ans">
+        <span class="alabel">Solution.</span>
+        <p class="step">(d) The graph above: sales rise overall, dipping in April and easing in June.</p>
+        <p class="step">(e) <span class="m">(20 − 12) ÷ 12 × 100% = 8 ÷ 12 × 100% ≈ 66.7%</span></p>
+        <p class="step">(f) Highest: May, $21k.&ensp;Lowest: January, $12k.</p>
+        <p class="res two"><span class="m">increase ≈ 66.7%</span><span class="m">max May · min Jan</span></p>
       </div>
     </article>
   </div>

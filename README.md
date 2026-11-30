@@ -4,7 +4,7 @@
 
 # 📐 Mathematical Problems
 
-### Eight exercises in set theory, linear algebra and calculus: an interactive, textbook-style slide deck
+### Nine exercises in set theory, linear algebra, calculus and statistics: an interactive, textbook-style slide deck
 
 *Ivory paper, serif type and a faint graph-paper grid. Two problems per page,<br>with solutions that stay hidden until you press <kbd>↓</kbd>.*
 
@@ -28,7 +28,7 @@
 |:-:|---|---|
 | 📜 | **Classical textbook look** | Warm paper, a graph-paper grid, thin rules and serif type. Problems are set like a textbook: **Problem 1.** in small caps, then the task, the formula and an italic *Solution.* |
 | 🙈 | **Solutions hidden by default** | Each problem keeps a reserved solution box. Press <kbd>↓</kbd> to reveal the solutions one at a time and <kbd>↑</kbd> to hide them again. Nothing else on the page moves. |
-| 🎨 | **One ink colour per page** | Oxblood, green, ochre, blue and violet. The paper, grid, rules and text are all tinted by the page's colour, and the whole page fades smoothly to the next colour when you turn the page. |
+| 🎨 | **One ink colour per page** | Oxblood, green, ochre, blue, violet and plum. The paper, grid, rules and text are all tinted by the page's colour, and the whole page fades smoothly to the next colour when you turn the page. |
 | ∫ | **Math without a library** | Powers, integral signs, fractions and matrices in round brackets are all built with plain HTML and CSS on the *STIX Two* math font. No KaTeX, no MathJax. |
 | 📈 | **Self-drawing figure** | The title page has a "Fig. 1" plate: the parabola `y = 2x²` and its tangent line draw themselves in when the page opens. |
 | 🪶 | **Three small files** | `index.html`, `style.css` and `main.js` (about 90 lines). No framework, no bundler, no server. |
@@ -65,7 +65,7 @@ Then press <kbd>F</kbd> for full screen and <kbd>→</kbd> to begin.
 | <kbd>F</kbd> | Toggle full screen |
 | 🖱 Click a problem | Toggle that problem's solution |
 | 👆 Swipe | Next / previous on touch screens |
-| 🔗 `index.html#4` | Open directly on page 4, Derivatives (works for `#1` – `#5`) |
+| 🔗 `index.html#4` | Open directly on page 4, Derivatives (works for `#1` – `#6`) |
 
 Solutions are hidden again whenever you come back to a page. The two small circles marked *Solutions* in the footer show which ones are currently visible.
 
@@ -93,6 +93,7 @@ Each problem page holds the **two problems from one source picture**, with only 
 | 3 | **§ II · Matrix *operations*** | ![violet](https://img.shields.io/badge/-violet-5e4785?style=flat-square) | **3.** `2A − B` and `AB` · **4.** Determinant of `M` |
 | 4 | **§ III · Slope and the *derivative*** | ![green](https://img.shields.io/badge/-green-2f6b4f?style=flat-square) | **5.** Slope of `y = 2x²` at `x = 6` · **6.** Derivative of `5x⁵(12x² + 4)` |
 | 5 | **§ IV · Find the *integrals*** | ![blue](https://img.shields.io/badge/-blue-2a5a8a?style=flat-square) | **7.** `∫(3x² − 4x + 5) dx` · **8.** `∫4x dx` |
+| 6 | **§ V · Monthly *sales*** | ![plum](https://img.shields.io/badge/-plum-7a3a5e?style=flat-square) | **9.** Sales Jan–Jun `12, 15, 18, 14, 21, 20` ($k): mean, median, mode · line graph, % increase, highest/lowest month |
 
 <details>
 <summary><b>📸 All pages</b></summary>
@@ -123,6 +124,7 @@ Each problem page holds the **two problems from one source picture**, with only 
 | 6 | `d/dx [5x⁵(12x² + 4)]` | `60x⁷ + 20x⁵` → **`420x⁶ + 100x⁴`** |
 | 7 | `∫(3x² − 4x + 5) dx` | **`x³ − 2x² + 5x + C`** |
 | 8 | `∫4x dx` | `4 · x²/2 + C` = **`2x² + C`** |
+| 9 | Sales `12, 15, 18, 14, 21, 20` | mean `100/6` ≈ **16.67**, median `(15 + 18)/2` = **16.5**, **no mode**; increase `8/12` ≈ **66.7 %**; highest **May**, lowest **January** |
 
 </details>
 
@@ -160,7 +162,7 @@ flowchart LR
 
 ```text
 math_presentation/
-├── index.html          ← all 5 pages: title + 8 problems with their solutions
+├── index.html          ← all 6 pages: title + 9 problems with their solutions
 ├── style.css           ← paper theme, colour mixing, layout, math typesetting
 ├── main.js             ← navigation, solution reveal, progress bar
 ├── docs/               ← README screenshots
@@ -179,7 +181,7 @@ Each problem is one `<article class="prob">` inside a page's `<div class="pair">
 
 ```html
 <article class="prob rv">
-  <h3><b>Problem 9.</b> <em>Chain rule</em></h3>
+  <h3><b>Problem 10.</b> <em>Chain rule</em></h3>
   <p class="task">Find the derivative of the function.</p>
   <div class="math"><span class="m">(3<i>x</i> + 1)<sup>4</sup></span></div>
   <div class="ans">

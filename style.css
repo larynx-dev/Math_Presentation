@@ -210,3 +210,19 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em;margin-left:.04em}
 .prob.open .chart .pts,.prob.open .chart .val{opacity:1;transition:opacity .6s 1.1s}
 .prob.open .chart .mean{opacity:1;transition:opacity .6s 1.5s}
 @media (max-height:780px){.chart{max-height:21vh}.data{font-size:clamp(16px,1.3vw,20px)}}
+
+/* ------------------------------------------------------- attendees page */
+.attendees{align-items:center;text-align:center}
+.attendees .roll li{text-align:left}
+.roll-wrap{width:min(100%,780px)}
+.roll{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--soft);border-bottom:1.5px solid var(--soft)}
+.roll li{display:flex;align-items:baseline;gap:16px;padding:clamp(9px,1.6vh,15px) 0;border-bottom:1px solid var(--hair);font-size:clamp(20px,1.75vw,29px);color:var(--ink)}
+.roll li:last-child{border-bottom:0}
+.roll i{width:44px;font-style:normal;color:var(--accent);font-variant-numeric:lining-nums}
+.roll b{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-6px)}
+.roll u{text-decoration:none;font-family:var(--f-math);font-size:.88em;letter-spacing:.03em;color:var(--soft)}
+.roll li.cap{padding:8px 0;border-bottom:1px solid var(--rule);font:italic clamp(15px,1.2vw,18px) var(--f-body);color:var(--muted)}
+.roll li.cap i,.roll li.cap u{font:inherit;color:inherit;letter-spacing:0}
+.roll li.cap b{border:0}
+.roll-note{margin:14px 0 0;font:italic clamp(15px,1.2vw,18px) var(--f-body);color:var(--muted)}
+.roll-note span{margin:0 .35em}

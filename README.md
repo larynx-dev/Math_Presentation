@@ -65,7 +65,7 @@ Then press <kbd>F</kbd> for full screen and <kbd>→</kbd> to begin.
 | <kbd>F</kbd> | Toggle full screen |
 | 🖱 Click a problem | Toggle that problem's solution |
 | 👆 Swipe | Next / previous on touch screens |
-| 🔗 `index.html#4` | Open directly on page 4, Derivatives (works for `#1` – `#6`) |
+| 🔗 `index.html#4` | Open directly on page 4, Derivatives (works for `#1` – `#7`) |
 
 Solutions are hidden again whenever you come back to a page. The two small circles marked *Solutions* in the footer show which ones are currently visible.
 
@@ -94,6 +94,7 @@ Each problem page holds the **two problems from one source picture**, with only 
 | 4 | **§ III · Slope and the *derivative*** | ![green](https://img.shields.io/badge/-green-2f6b4f?style=flat-square) | **5.** Slope of `y = 2x²` at `x = 6` · **6.** Derivative of `5x⁵(12x² + 4)` |
 | 5 | **§ IV · Find the *integrals*** | ![blue](https://img.shields.io/badge/-blue-2a5a8a?style=flat-square) | **7.** `∫(3x² − 4x + 5) dx` · **8.** `∫4x dx` |
 | 6 | **§ V · Monthly *sales*** | ![plum](https://img.shields.io/badge/-plum-7a3a5e?style=flat-square) | **9.** Sales Jan–Jun `12, 15, 18, 14, 21, 20` ($k): mean, median, mode · line graph, % increase, highest/lowest month |
+| 7 | **List of *attendees*** | ![oxblood](https://img.shields.io/badge/-oxblood-8a3b2e?style=flat-square) | Closing page: attendees and their IDs, sorted alphabetically |
 
 <details>
 <summary><b>📸 All pages</b></summary>
@@ -162,7 +163,7 @@ flowchart LR
 
 ```text
 math_presentation/
-├── index.html          ← all 6 pages: title + 9 problems with their solutions
+├── index.html          ← all 7 pages: title, 9 problems with solutions, attendees
 ├── style.css           ← paper theme, colour mixing, layout, math typesetting
 ├── main.js             ← navigation, solution reveal, progress bar
 ├── docs/               ← README screenshots

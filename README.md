@@ -90,7 +90,7 @@ Each problem page holds the **two problems from one source picture**, with only 
 |:-:|---|:-:|---|
 | 1 | **Mathematical *Problems*** | ![oxblood](https://img.shields.io/badge/-oxblood-8a3b2e?style=flat-square) | Title page, table of contents, Fig. 1 |
 | 2 | **§ I · Set *notation*** | ![ochre](https://img.shields.io/badge/-ochre-9a6420?style=flat-square) | **1.** `A = {2, 4, 6, 8, 10}` in set-builder notation · **2.** `B = {x ∈ ℤ \| −3 < x ≤ 4}` in roster form |
-| 3 | **§ II · Matrix *operations*** | ![violet](https://img.shields.io/badge/-violet-5e4785?style=flat-square) | **3.** `2A − B` and `AB` · **4.** Determinant of `M` |
+| 3 | **§ II · Matrix *operations*** | ![violet](https://img.shields.io/badge/-violet-5e4785?style=flat-square) | **3.** `A + B` · **4.** Determinant of `M` |
 | 4 | **§ III · Slope and the *derivative*** | ![green](https://img.shields.io/badge/-green-2f6b4f?style=flat-square) | **5.** Slope of `y = 2x²` at `x = 6` · **6.** Derivative of `5x⁵(12x² + 4)` |
 | 5 | **§ IV · Find the *integrals*** | ![blue](https://img.shields.io/badge/-blue-2a5a8a?style=flat-square) | **7.** `∫(3x² − 4x + 5) dx` · **8.** `∫4x dx` |
 | 6 | **§ V · Monthly *sales*** | ![plum](https://img.shields.io/badge/-plum-7a3a5e?style=flat-square) | **9.** Sales Jan–Jun `12, 15, 18, 14, 21, 20` ($k): mean, median, mode · line graph, % increase, highest/lowest month |
@@ -119,7 +119,7 @@ Each problem page holds the **two problems from one source picture**, with only 
 |:-:|---|---|
 | 1 | `A = {2, 4, 6, 8, 10}` | **`A = {x \| x = 2n, n ∈ ℕ, 1 ≤ n ≤ 5}`** |
 | 2 | `B = {x ∈ ℤ \| −3 < x ≤ 4}` | **`B = {−2, −1, 0, 1, 2, 3, 4}`** |
-| 3 | `2A − B`, `AB` | **`2A − B = (3 4; 6 3)`**, **`AB = (2 1; 3 14)`** |
+| 3 | `A + B` | **`A + B = (3 −1; 3 9)`** |
 | 4 | `det M`, `M = (4 7; 2 6)` | `4·6 − 7·2` = **10** |
 | 5 | Slope of `y = 2x²` at `x = 6` | `y′ = 4x`, so the slope is **24** |
 | 6 | `d/dx [5x⁵(12x² + 4)]` | `60x⁷ + 20x⁵` → **`420x⁶ + 100x⁴`** |

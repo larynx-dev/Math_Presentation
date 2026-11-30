@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2026-11-30">
 </head>
 <body>
 
@@ -104,13 +104,14 @@
   </div>
   <div class="pair">
     <article class="prob rv">
-      <h3><b>Problem 3.</b> <em>Matrix operations</em></h3>
-      <p class="task">Using <span class="m"><i>A</i></span> and <span class="m"><i>B</i></span>, find (a) <span class="m">2<i>A</i> − <i>B</i></span> and (b) <span class="m"><i>AB</i></span>.</p>
+      <h3><b>Problem 3.</b> <em>Matrix addition</em></h3>
+      <p class="task">Find <span class="m"><i>A</i> + <i>B</i></span>.</p>
       <div class="math"><span class="m"><i>A</i> = <span class="mat"><span>2</span><span>1</span><span>3</span><span>4</span></span>,&ensp; <i>B</i> = <span class="mat"><span>1</span><span>−2</span><span>0</span><span>5</span></span></span></div>
       <div class="ans">
         <span class="alabel">Solution.</span>
-        <p class="res two"><span class="m">(a)&ensp;2<i>A</i> − <i>B</i> = <span class="mat"><span>3</span><span>4</span><span>6</span><span>3</span></span></span><span class="m">(b)&ensp;<i>AB</i> = <span class="mat"><span>2</span><span>1</span><span>3</span><span>14</span></span></span></p>
-        <p class="step">Each entry of <span class="m"><i>AB</i></span> is a row of <span class="m"><i>A</i></span> times a column of <span class="m"><i>B</i></span>, e.g. <span class="m">3·(−2) + 4·5 = 14</span></p>
+        <p class="step">Add the entries in the same position:</p>
+        <p class="step"><span class="m"><i>A</i> + <i>B</i> = <span class="mat"><span>2 + 1</span><span>1 + (−2)</span><span>3 + 0</span><span>4 + 5</span></span></span></p>
+        <p class="res"><span class="m"><i>A</i> + <i>B</i> = <span class="mat"><span>3</span><span>−1</span><span>3</span><span>9</span></span></span></p>
       </div>
     </article>
     <article class="prob rv">
@@ -273,6 +274,6 @@
 
 </main>
 
-<script src="main.js"></script>
+<script src="main.js?v=2026-11-30"></script>
 </body>
 </html>
